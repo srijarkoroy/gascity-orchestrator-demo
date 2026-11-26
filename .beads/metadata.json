@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "gascity_orchestrator_demo",
+  "project_id": "7a977f7c-25e0-4286-9994-4cf9e980606f"
+}
