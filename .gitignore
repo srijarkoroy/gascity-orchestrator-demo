@@ -42,3 +42,8 @@ out/
 .beads-credential-key
 .beads/proxieddb/
 *.gate.lock*
+
+# Gas City
+.gc-artifacts/
+.beads/*
+!.beads/identity.toml
