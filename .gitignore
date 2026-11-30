@@ -42,3 +42,10 @@ out/
 .beads-credential-key
 .beads/proxieddb/
 *.gate.lock*
+
+# Local orchestration artifacts
+.gc-artifacts/
+.agents/
+
+# Beads
+.beads/**
